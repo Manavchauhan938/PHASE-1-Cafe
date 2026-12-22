@@ -75,13 +75,14 @@
         </div>
         <p class="muted" id="gallery-status" role="status"></p>
       </div>
-      <!-- PLACEHOLDER: 12 illustrations standing in for photos. To use a real photo, put it in
+      <!-- PLACEHOLDER: 9 illustrations below still stand in for photos. To use a real photo, put it in
            images/gallery/ and change the src and alt below. The lightbox uses the same image. -->
-      <ul class="gallery" id="gallery">
-        <li class="reveal" data-category="interiors">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Window seats (photo placeholder)" data-testid="gallery-item-01">
-            <span class="frame"><img src="images/gallery/01-window-seats.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: two arched windows above a long bench"></span>
-            <span class="label">Window seats<small>Interiors, photo placeholder</small></span>
+      <ul class="gallery" id="gallery" data-filter="all">
+        <!-- Real photo from the cafe's own Google Business listing -->
+        <li class="feature reveal" data-category="interiors">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The counter at PHASE 1" data-full="images/gallery/interior-counter-1800.jpg" data-testid="gallery-item-01">
+            <span class="frame"><img src="images/gallery/interior-counter-1800.jpg" srcset="images/gallery/interior-counter-900.jpg 900w, images/gallery/interior-counter-1800.jpg 1800w" sizes="(min-width: 1100px) 1240px, 92vw" width="1800" height="1800" loading="lazy" decoding="async" alt="The PHASE 1 counter: a lit PHASE 1 sign above a textured stone bar with an espresso machine, grinder and potted plants"></span>
+            <span class="label">The counter<small>Interiors</small></span>
           </button>
         </li>
         <li class="reveal" data-category="drinks">
@@ -102,53 +103,47 @@
             <span class="label">Four cups, one table<small>Moments, photo placeholder</small></span>
           </button>
         </li>
-        <li class="reveal" data-category="interiors">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The long table (photo placeholder)" data-testid="gallery-item-05">
-            <span class="frame"><img src="images/gallery/02-long-table.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a long shared table under three pendant lamps"></span>
-            <span class="label">The long table<small>Interiors, photo placeholder</small></span>
-          </button>
-        </li>
         <li class="reveal" data-category="drinks">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Iced and tall (photo placeholder)" data-testid="gallery-item-06">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Iced and tall (photo placeholder)" data-testid="gallery-item-05">
             <span class="frame"><img src="images/gallery/05-iced-and-tall.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall iced drink with a straw"></span>
             <span class="label">Iced and tall<small>Drinks, photo placeholder</small></span>
           </button>
         </li>
         <li class="reveal" data-category="food">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Stacked sandwich (photo placeholder)" data-testid="gallery-item-07">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Stacked sandwich (photo placeholder)" data-testid="gallery-item-06">
             <span class="frame"><img src="images/gallery/08-stacked-sandwich.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall layered sandwich held with a pick"></span>
             <span class="label">Stacked sandwich<small>Food, photo placeholder</small></span>
           </button>
         </li>
         <li class="reveal" data-category="moments">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="After midnight (photo placeholder)" data-testid="gallery-item-08">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="After midnight (photo placeholder)" data-testid="gallery-item-07">
             <span class="frame"><img src="images/gallery/11-after-midnight.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a crescent moon over dark blue waves"></span>
             <span class="label">After midnight<small>Moments, photo placeholder</small></span>
           </button>
         </li>
-        <li class="reveal" data-category="interiors">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The counter (photo placeholder)" data-testid="gallery-item-09">
-            <span class="frame"><img src="images/gallery/03-the-counter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: the cafe counter with shelves of cups and jars"></span>
-            <span class="label">The counter<small>Interiors, photo placeholder</small></span>
-          </button>
-        </li>
         <li class="reveal" data-category="drinks">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Slow pour (photo placeholder)" data-testid="gallery-item-10">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Slow pour (photo placeholder)" data-testid="gallery-item-08">
             <span class="frame"><img src="images/gallery/06-slow-pour.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: pour over coffee dripping into a glass flask"></span>
             <span class="label">Slow pour<small>Drinks, photo placeholder</small></span>
           </button>
         </li>
         <li class="reveal" data-category="food">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Burnt Basque cheesecake (photo placeholder)" data-testid="gallery-item-11">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Burnt Basque cheesecake (photo placeholder)" data-testid="gallery-item-09">
             <span class="frame"><img src="images/gallery/09-basque-cheesecake.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a slice of cheesecake on a blue plate"></span>
             <span class="label">Burnt Basque cheesecake<small>Food, photo placeholder</small></span>
           </button>
         </li>
         <li class="reveal" data-category="moments">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="First chapter (photo placeholder)" data-testid="gallery-item-12">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="First chapter (photo placeholder)" data-testid="gallery-item-10">
             <span class="frame"><img src="images/gallery/12-first-chapter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: an open book with waves and a ring on its pages"></span>
             <span class="label">First chapter<small>Moments, photo placeholder</small></span>
           </button>
+        </li>
+        <li class="follow-tile">
+          <a href="https://www.instagram.com/phase1cafe/" target="_blank" rel="noopener noreferrer" aria-label="See more on Instagram, @phase1cafe (opens in a new tab)" data-testid="gallery-instagram">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
+            <span>See more on Instagram</span>
+          </a>
         </li>
       </ul>
     </section>

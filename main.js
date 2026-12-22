@@ -188,11 +188,12 @@
   const gallery = $("#gallery");
   const lightbox = $("#lightbox");
   if (gallery && lightbox) {
-    const items = $$("li", gallery);
+    const items = $$("li[data-category]", gallery);
     const status = $("#gallery-status");
-    const applyGallery = setupFilters($("#gallery-filters"), items, () => {
+    const applyGallery = setupFilters($("#gallery-filters"), items, (value) => {
+      gallery.dataset.filter = value; // the layout in styles.css adapts to the filter
       const n = items.filter((i) => !i.hidden).length;
-      status.textContent = n + " photos";
+      status.textContent = n + (n === 1 ? " photo" : " photos");
       items.forEach((i) => i.classList.add("is-in"));
     });
     applyGallery("all");
@@ -207,7 +208,7 @@
     const show = (i) => {
       index = (i + set.length) % set.length;
       const src = $("img", set[index]);
-      image.src = src.currentSrc || src.src;
+      image.src = set[index].dataset.full || src.currentSrc || src.src;
       image.alt = src.alt;
       caption.textContent = set[index].dataset.caption;
       counter.textContent = (index + 1) + " of " + set.length;
