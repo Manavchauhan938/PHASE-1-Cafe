@@ -107,6 +107,55 @@
     reveals.forEach((el) => el.classList.add("is-in"));
   }
 
+  /* Review carousel ----------------------------------------------------------
+     Changes by itself while on screen. Stops on hover, a tap or keyboard focus,
+     or with the Pause button that appears when reached with the Tab key. */
+  const carousel = $("#review-carousel");
+  const slides = carousel ? $$(".review-slide", carousel) : [];
+  if (slides.length > 1) {
+    const toggle = $("#review-toggle");
+    const list = $("#review-slides");
+    let index = 0;
+    let timer = 0;
+    let paused = false;
+    let onScreen = !("IntersectionObserver" in window);
+
+    const schedule = () => {
+      clearTimeout(timer);
+      if (paused || !onScreen || document.hidden || carousel.matches(":hover") || $(":focus-visible", carousel)) return;
+      const words = slides[index].textContent.trim().split(/\s+/).length;
+      timer = setTimeout(() => show(index + 1), 4500 + words * 120); // longer reviews stay longer
+    };
+    const show = (n) => {
+      index = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle("is-current", i === index));
+      schedule();
+    };
+    const setPaused = (value) => {
+      paused = value;
+      toggle.textContent = paused ? "Play reviews" : "Pause reviews";
+      list.setAttribute("aria-live", paused ? "polite" : "off");
+      schedule();
+    };
+
+    carousel.classList.add("is-carousel");
+    $("#review-controls").hidden = false;
+    $("#review-prev").addEventListener("click", () => show(index - 1));
+    $("#review-next").addEventListener("click", () => show(index + 1));
+    // Read reviews out only while someone is using the buttons
+    carousel.addEventListener("focusin", () => list.setAttribute("aria-live", "polite"));
+    carousel.addEventListener("focusout", () => list.setAttribute("aria-live", "off"));
+    toggle.addEventListener("click", () => setPaused(!paused));
+    ["mouseenter", "mouseleave", "focusin"].forEach((e) => carousel.addEventListener(e, schedule));
+    carousel.addEventListener("focusout", () => setTimeout(schedule));
+    document.addEventListener("visibilitychange", schedule);
+    if (!onScreen) {
+      new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; schedule(); }, { threshold: 0.4 }).observe(carousel);
+    }
+    setPaused(paused);
+    show(0);
+  }
+
   /* Background video ----------------------------------------------------------------
      Autoplay starts here rather than with the HTML attribute, so visitors who prefer
      reduced motion never see it move, and the file loads only when it is near view. */

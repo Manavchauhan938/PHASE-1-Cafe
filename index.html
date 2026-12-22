@@ -201,8 +201,7 @@
           <a class="btn" href="about.html" data-testid="story-about">Read our story</a>
         </div>
         <div class="art reveal">
-          <img src="images/gallery/12-first-chapter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Illustration of an open book with the cafe's wave and ring marks on its pages">
-          <span class="tag">Photo placeholder</span>
+          <img class="is-wide" src="images/phase-1-sign.jpg" srcset="images/phase-1-sign-680.jpg 680w, images/phase-1-sign.jpg 1360w" sizes="(min-width: 1240px) 570px, (min-width: 860px) 45vw, 92vw" width="1360" height="1020" loading="lazy" decoding="async" alt="The PHASE 1 Cafe sign glowing on the stone front wall at dusk, with plants below">
         </div>
       </div>
     </section>
@@ -213,21 +212,36 @@
         <div class="section-head">
           <div>
             <h2 id="reviews-title">What people say after</h2>
-            <!-- From the cafe's Google listing, checked 22 December 2026. Update the rating and count from time to time. -->
+            <!-- From the cafe's Google listing, checked 22 December 2026. -->
           </div>
         </div>
         <div class="reviews">
-          <figure class="card review is-main reveal">
-            <blockquote><p>“The ambience is very creative and different from usual pastel colored cafes.”</p></blockquote>
-            <figcaption>Mahek Bloch, Google review</figcaption>
-          </figure>
-          <div class="card review reveal">
-            <p class="review-score"><strong>4.8</strong> out of 5</p>
-            <p>From 56 Google reviews, December 2026</p>
-          </div>
-          <div class="card review reveal">
-            <p>Guests often mention the friendly staff, the ambience and how well it suits an evening with friends.</p>
-            <p><a class="btn btn-line-navy" href="https://www.google.com/maps?cid=2153075898877506506" target="_blank" rel="noopener noreferrer" aria-label="Read all reviews on Google (opens in a new tab)" data-testid="reviews-google">Read all reviews</a></p>
+          <!-- To add a review, copy one <figure class="review-slide"> block. main.js picks it up by itself. -->
+          <div class="card review is-main on-dark reveal" id="review-carousel" role="group" aria-roledescription="carousel" aria-label="Google reviews from guests">
+            <div class="review-slides" id="review-slides">
+              <figure class="review-slide">
+                <blockquote><p>“Amazing café with delicious food and a lovely ambience! ❤️ Absolutely loved their Biscoff shake, pizza, and French fries. The owner and staff are super friendly, polite, and welcoming. Great seating and a perfect place to chill with friends. A must-visit café! Highly recommended!!”</p></blockquote>
+                <figcaption>Manav, Google review</figcaption>
+              </figure>
+              <figure class="review-slide">
+                <blockquote><p>“The ambience is very creative and different from usual pastel colored cafes.”</p></blockquote>
+                <figcaption>Mahek Bloch, Google review</figcaption>
+              </figure>
+              <figure class="review-slide">
+                <blockquote><p>“Beautiful café, delicious food and excellent service. Had a wonderful experience! ✨”</p></blockquote>
+                <figcaption>Priya, Google review</figcaption>
+              </figure>
+              <figure class="review-slide">
+                <blockquote><p>“Aesthetic vibes. Calm and soothing place. Love variety of brewed coffee beans here.”</p></blockquote>
+                <figcaption>Sandip Khadaliya, Google review</figcaption>
+              </figure>
+            </div>
+            <div class="review-controls" id="review-controls" hidden>
+              <!-- Hidden until reached with the Tab key, so keyboard users can stop the reviews changing -->
+              <button class="review-pause" id="review-toggle" type="button" data-testid="review-toggle">Pause reviews</button>
+              <button class="review-btn" id="review-prev" type="button" aria-label="Previous review" aria-controls="review-slides" data-testid="review-prev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button class="review-btn" id="review-next" type="button" aria-label="Next review" aria-controls="review-slides" data-testid="review-next"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
           </div>
         </div>
       </div>
