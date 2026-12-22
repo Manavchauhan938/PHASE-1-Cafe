@@ -415,6 +415,9 @@ main:focus { outline: none; }
 .site-footer h2 { font-size: 1.25rem; margin-bottom: 10px; letter-spacing: 0; }
 .site-footer a:not(.btn) { display: inline-block; padding-block: 6px; color: var(--white); }
 .site-footer a:not(.btn):hover { color: var(--sand); }
+.site-footer a.footer-link { display: flex; align-items: center; gap: 12px; width: fit-content; min-height: 44px; text-decoration: none; }
+.footer-link .icon { color: var(--sand); }
+.footer-link:hover span { text-decoration: underline; }
 .site-footer address { max-width: 34ch; }
 .footer-brand img { width: 190px; }
 .footer-brand p { margin: 18px 0 24px; }
