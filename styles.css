@@ -264,6 +264,8 @@ main:focus { outline: none; }
 .review { display: flex; flex-direction: column; justify-content: space-between; gap: 28px; padding: 28px; }
 .review blockquote p { font: 400 1.25rem/1.45 var(--font-head); }
 .review figcaption { font-size: 1rem; color: var(--navy-soft); }
+.review-score { font: 400 1.25rem/1.2 var(--font-head); }
+.review-score strong { font-size: 3rem; font-weight: 500; color: var(--blue); }
 .review.is-main { background: var(--blue); border-color: var(--blue); color: var(--white); padding: clamp(28px, 4vw, 52px); }
 .review.is-main blockquote p { font-size: clamp(1.5rem, 2.8vw, 2.25rem); line-height: 1.25; letter-spacing: -0.01em; }
 .review.is-main figcaption { color: var(--white); }
