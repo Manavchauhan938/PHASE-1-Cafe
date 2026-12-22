@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | PHASE 1 Cafe, Ahmedabad</title>
+  <meta name="description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the drinks, the food and the moments in between.">
+  <!-- BEFORE LAUNCH: replace https://www.example.com/ with your domain in all .html files,
+       then uncomment the canonical link. -->
+  <!-- <link rel="canonical" href="https://www.example.com/gallery.html"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PHASE 1 Cafe">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Gallery | PHASE 1 Cafe, Ahmedabad">
+  <meta property="og:description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the drinks, the food and the moments in between.">
+  <meta property="og:url" content="https://www.example.com/gallery.html">
+  <meta property="og:image" content="https://www.example.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PHASE 1 cafe logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f6f1">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Loaded without blocking, so a slow font server never delays the page -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Jost:wght@400;500&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Jost:wght@400;500&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-testid="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="PHASE 1, home" data-testid="header-logo">
+        <img src="images/logo.png" width="730" height="248" alt="PHASE 1">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" data-testid="nav-toggle">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html" data-testid="nav-home"><span>Home</span></a></li>
+          <li><a href="menu.html" data-testid="nav-menu"><span>Menu</span></a></li>
+          <li><a href="about.html" data-testid="nav-about"><span>About</span></a></li>
+          <li><a href="gallery.html" aria-current="page" data-testid="nav-gallery"><span>Gallery</span></a></li>
+          <li><a href="contact.html" data-testid="nav-contact"><span>Contact</span></a></li>
+          <li><a class="btn btn-small" href="contact.html#reserve" data-testid="nav-reserve">Reserve a table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-head on-dark">
+      <div class="wrap">
+        <h1>Gallery</h1>
+        <p class="lead">The room, the cups, the plates, and what happens around them.</p>
+      </div>
+      <div class="wave-edge" style="--next: var(--cream)" aria-hidden="true"></div>
+    </section>
+
+    <section class="wrap" style="padding-block: 40px var(--section)" aria-label="Photos">
+      <div class="gallery-bar">
+        <div class="filters" id="gallery-filters" role="group" aria-label="Filter photos" hidden>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true" data-testid="gallery-filter-all">All</button>
+          <button class="filter" type="button" data-filter="interiors" aria-pressed="false" data-testid="gallery-filter-interiors">Interiors</button>
+          <button class="filter" type="button" data-filter="drinks" aria-pressed="false" data-testid="gallery-filter-drinks">Drinks</button>
+          <button class="filter" type="button" data-filter="food" aria-pressed="false" data-testid="gallery-filter-food">Food</button>
+          <button class="filter" type="button" data-filter="moments" aria-pressed="false" data-testid="gallery-filter-moments">Moments</button>
+        </div>
+        <p class="muted" id="gallery-status" role="status"></p>
+      </div>
+      <!-- PLACEHOLDER: 12 illustrations standing in for photos. To use a real photo, put it in
+           images/gallery/ and change the src and alt below. The lightbox uses the same image. -->
+      <ul class="gallery" id="gallery">
+        <li class="reveal" data-category="interiors">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Window seats (photo placeholder)" data-testid="gallery-item-01">
+            <span class="frame"><img src="images/gallery/01-window-seats.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: two arched windows above a long bench"></span>
+            <span class="label">Window seats<small>Interiors, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="drinks">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Latte from above (photo placeholder)" data-testid="gallery-item-02">
+            <span class="frame"><img src="images/gallery/04-latte-from-above.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a latte seen from above with leaf art in the foam"></span>
+            <span class="label">Latte from above<small>Drinks, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="food">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Pizza, one slice down (photo placeholder)" data-testid="gallery-item-03">
+            <span class="frame"><img src="images/gallery/07-stone-baked-pizza.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a round pizza with one slice missing"></span>
+            <span class="label">Pizza, one slice down<small>Food, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="moments">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Four cups, one table (photo placeholder)" data-testid="gallery-item-04">
+            <span class="frame"><img src="images/gallery/10-friends-first.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: four coffee cups close together on a table"></span>
+            <span class="label">Four cups, one table<small>Moments, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="interiors">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The long table (photo placeholder)" data-testid="gallery-item-05">
+            <span class="frame"><img src="images/gallery/02-long-table.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a long shared table under three pendant lamps"></span>
+            <span class="label">The long table<small>Interiors, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="drinks">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Iced and tall (photo placeholder)" data-testid="gallery-item-06">
+            <span class="frame"><img src="images/gallery/05-iced-and-tall.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall iced drink with a straw"></span>
+            <span class="label">Iced and tall<small>Drinks, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="food">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Stacked sandwich (photo placeholder)" data-testid="gallery-item-07">
+            <span class="frame"><img src="images/gallery/08-stacked-sandwich.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall layered sandwich held with a pick"></span>
+            <span class="label">Stacked sandwich<small>Food, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="moments">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="After midnight (photo placeholder)" data-testid="gallery-item-08">
+            <span class="frame"><img src="images/gallery/11-after-midnight.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a crescent moon over dark blue waves"></span>
+            <span class="label">After midnight<small>Moments, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="interiors">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The counter (photo placeholder)" data-testid="gallery-item-09">
+            <span class="frame"><img src="images/gallery/03-the-counter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: the cafe counter with shelves of cups and jars"></span>
+            <span class="label">The counter<small>Interiors, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="drinks">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Slow pour (photo placeholder)" data-testid="gallery-item-10">
+            <span class="frame"><img src="images/gallery/06-slow-pour.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: pour over coffee dripping into a glass flask"></span>
+            <span class="label">Slow pour<small>Drinks, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="food">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Burnt Basque cheesecake (photo placeholder)" data-testid="gallery-item-11">
+            <span class="frame"><img src="images/gallery/09-basque-cheesecake.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a slice of cheesecake on a blue plate"></span>
+            <span class="label">Burnt Basque cheesecake<small>Food, photo placeholder</small></span>
+          </button>
+        </li>
+        <li class="reveal" data-category="moments">
+          <button class="shot" type="button" aria-haspopup="dialog" data-caption="First chapter (photo placeholder)" data-testid="gallery-item-12">
+            <span class="frame"><img src="images/gallery/12-first-chapter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: an open book with waves and a ring on its pages"></span>
+            <span class="label">First chapter<small>Moments, photo placeholder</small></span>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <dialog class="lightbox on-dark" id="lightbox" aria-label="Photo viewer" data-testid="lightbox">
+      <div class="lightbox-inner">
+        <div class="lightbox-top">
+          <p id="lightbox-counter" data-testid="lightbox-counter"></p>
+          <button class="round-btn" id="lightbox-close" type="button" aria-label="Close photo viewer" data-testid="lightbox-close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="lightbox-stage"><img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="800" height="800" alt=""></div>
+        <div class="lightbox-bottom">
+          <button class="round-btn" id="lightbox-prev" type="button" aria-label="Previous photo" data-testid="lightbox-prev"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <p class="lightbox-caption" id="lightbox-caption" aria-live="polite" data-testid="lightbox-caption"></p>
+          <button class="round-btn" id="lightbox-next" type="button" aria-label="Next photo" data-testid="lightbox-next"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wave-edge" style="--next: var(--navy); background: var(--cream)" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-white.png" width="730" height="248" loading="lazy" alt="PHASE 1">
+          <p>Every great story starts at Phase 1.</p>
+          <a class="btn btn-sand" href="https://wa.me/917984289287" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp (opens in a new tab)" data-whatsapp-link data-testid="footer-whatsapp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            Chat with us
+          </a>
+        </div>
+        <div>
+          <h2>Address</h2>
+          <address>Phase 1 Cafe, Thaltej - Shilaj Rd, near Nataraj Farm, Shilaj, Ahmedabad, Gujarat 380059</address>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Every day<br>11:00 AM to 1:00 AM</p>
+        </div>
+        <div>
+          <h2>Follow and call</h2>
+          <a href="https://www.instagram.com/phase1cafe/" target="_blank" rel="noopener noreferrer" aria-label="PHASE 1 on Instagram (opens in a new tab)" data-testid="footer-instagram">Instagram @phase1cafe</a><br>
+          <a href="tel:+917984289287" data-phone-link data-testid="footer-call"><span data-phone-text>+91 79842 89287</span></a>
+        </div>
+      </div>
+      <p class="footer-base">© 2026 PHASE 1 Cafe, Ahmedabad</p>
+    </div>
+  </footer>
+</body>
+</html>

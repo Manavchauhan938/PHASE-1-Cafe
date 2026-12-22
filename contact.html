@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and Reservations | PHASE 1 Cafe, Ahmedabad</title>
+  <meta name="description" content="Reserve a table at PHASE 1 Cafe on WhatsApp, call us, or find us on Thaltej - Shilaj Road, Ahmedabad. Open every day, 11 AM to 1 AM.">
+  <!-- BEFORE LAUNCH: replace https://www.example.com/ with your domain in all .html files,
+       then uncomment the canonical link. -->
+  <!-- <link rel="canonical" href="https://www.example.com/contact.html"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PHASE 1 Cafe">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:title" content="Contact and Reservations | PHASE 1 Cafe, Ahmedabad">
+  <meta property="og:description" content="Reserve a table at PHASE 1 Cafe on WhatsApp, call us, or find us on Thaltej - Shilaj Road, Ahmedabad. Open every day, 11 AM to 1 AM.">
+  <meta property="og:url" content="https://www.example.com/contact.html">
+  <meta property="og:image" content="https://www.example.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PHASE 1 cafe logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f8f6f1">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Loaded without blocking, so a slow font server never delays the page -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Jost:wght@400;500&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Jost:wght@400;500&amp;display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Phase 1 Cafe",
+    "url": "https://www.example.com/",
+    "image": "https://www.example.com/images/og-image.jpg",
+    "logo": "https://www.example.com/images/logo.png",
+    "telephone": "+917984289287",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Thaltej - Shilaj Rd, near Nataraj Farm, Shilaj",
+      "addressLocality": "Ahmedabad",
+      "addressRegion": "Gujarat",
+      "postalCode": "380059",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "01:00"
+    },
+    "currenciesAccepted": "INR",
+    "hasMenu": "https://www.example.com/menu.html",
+    "acceptsReservations": true,
+    "sameAs": ["https://www.instagram.com/phase1cafe/"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-testid="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="PHASE 1, home" data-testid="header-logo">
+        <img src="images/logo.png" width="730" height="248" alt="PHASE 1">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" data-testid="nav-toggle">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html" data-testid="nav-home"><span>Home</span></a></li>
+          <li><a href="menu.html" data-testid="nav-menu"><span>Menu</span></a></li>
+          <li><a href="about.html" data-testid="nav-about"><span>About</span></a></li>
+          <li><a href="gallery.html" data-testid="nav-gallery"><span>Gallery</span></a></li>
+          <li><a href="contact.html" aria-current="page" data-testid="nav-contact"><span>Contact</span></a></li>
+          <li><a class="btn btn-small" href="contact.html#reserve" data-testid="nav-reserve">Reserve a table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-head on-dark">
+      <div class="wrap">
+        <h1>Save a table</h1>
+        <p class="lead">Tell us when you're coming and we'll keep a spot. Walk-ins are always welcome too.</p>
+      </div>
+      <div class="wave-edge" style="--next: var(--cream)" aria-hidden="true"></div>
+    </section>
+
+    <section class="wrap contact-grid" style="padding-block: 48px 0">
+      <div class="card form-card" id="reserve">
+        <h2>Reserve a table</h2>
+        <p>This opens WhatsApp with your details filled in. Your table is booked once we reply.</p>
+        <noscript><p style="margin-top: 16px">The form needs JavaScript. Please call us instead: <a href="tel:+917984289287" data-testid="noscript-call">+91 79842 89287</a></p></noscript>
+        <form id="reserve-form" novalidate data-testid="reserve-form">
+          <div class="form-grid">
+            <div class="field field-wide">
+              <label for="res-name">Name</label>
+              <input id="res-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="res-name-error" data-testid="reserve-name">
+              <p class="error" id="res-name-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="res-phone">Phone</label>
+              <input id="res-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required aria-describedby="res-phone-hint res-phone-error" data-testid="reserve-phone">
+              <p class="hint" id="res-phone-hint">10-digit mobile number</p>
+              <p class="error" id="res-phone-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="res-guests">Guests</label>
+              <input id="res-guests" name="guests" type="number" inputmode="numeric" min="1" max="20" step="1" value="2" required aria-describedby="res-guests-hint res-guests-error" data-testid="reserve-guests">
+              <p class="hint" id="res-guests-hint">Up to 20. More than that, call us.</p>
+              <p class="error" id="res-guests-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="res-date">Date</label>
+              <input id="res-date" name="date" type="date" required aria-describedby="res-date-error" data-testid="reserve-date">
+              <p class="error" id="res-date-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="res-time">Time</label>
+              <select id="res-time" name="time" required aria-describedby="res-time-hint res-time-error" data-testid="reserve-time"><option value="">Choose a time</option></select>
+              <p class="hint" id="res-time-hint">Last table at 12:30 AM</p>
+              <p class="error" id="res-time-error" role="alert"></p>
+            </div>
+          </div>
+          <button class="btn" type="submit" data-testid="reserve-submit">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            Send on WhatsApp
+          </button>
+          <p class="form-status" id="form-status" role="status" data-testid="reserve-status"></p>
+        </form>
+      </div>
+
+      <div class="contact-side">
+        <div>
+          <h2>Call us</h2>
+          <a class="big-link" href="tel:+917984289287" data-phone-link data-testid="contact-call"><span data-phone-text>+91 79842 89287</span></a>
+          <p class="muted">Best for same-day tables and big groups.</p>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Every day, 11:00 AM to 1:00 AM</p>
+          <p class="open-status" data-open-status>We close after midnight</p>
+        </div>
+        <div>
+          <h2>Find us</h2>
+          <address>Phase 1 Cafe, Thaltej - Shilaj Rd, near Nataraj Farm, Shilaj, Ahmedabad, Gujarat 380059</address>
+        </div>
+      </div>
+    </section>
+
+    <section class="section location" id="location" aria-labelledby="location-title">
+      <div class="wrap">
+        <h2 id="location-title">Location</h2>
+        <div class="card reveal">
+          <iframe class="location-map" src="https://www.google.com/maps?q=Phase%201%20Cafe%2C%20Thaltej%20-%20Shilaj%20Rd%2C%20near%20Nataraj%20Farm%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059&amp;z=16&amp;output=embed" title="Google map showing Phase 1 Cafe on Thaltej - Shilaj Road, Ahmedabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen data-testid="location-map"></iframe>
+          <div class="location-info">
+            <h3>Phase 1 Cafe</h3>
+            <address>Thaltej - Shilaj Rd, near Nataraj Farm, Shilaj, Ahmedabad, Gujarat 380059</address>
+          </div>
+          <a class="location-row" href="https://www.google.com/maps/dir/?api=1&amp;destination=Phase%201%20Cafe%2C%20Thaltej%20-%20Shilaj%20Rd%2C%20near%20Nataraj%20Farm%2C%20Shilaj%2C%20Ahmedabad%2C%20Gujarat%20380059" target="_blank" rel="noopener noreferrer" aria-label="Get directions on Google Maps (opens in a new tab)" data-testid="location-directions">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 21.5S4.5 15 4.5 9.6a7.5 7.5 0 0 1 15 0C19.5 15 12 21.5 12 21.5z"/><circle cx="12" cy="9.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            Get directions
+          </a>
+          <a class="location-row" href="tel:+917984289287" data-phone-link data-testid="location-call">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 3.5h3.6l1.7 4.6-2.2 1.7a12.5 12.5 0 0 0 6.1 6.1l1.7-2.2 4.6 1.7V19a1.8 1.8 0 0 1-1.9 1.8C10.7 20.3 3.7 13.3 3.2 5.4A1.8 1.8 0 0 1 5 3.5z"/></svg>
+            <span data-phone-text>+91 79842 89287</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-dark">
+    <div class="wave-edge" style="--next: var(--navy); background: var(--cream)" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo-white.png" width="730" height="248" loading="lazy" alt="PHASE 1">
+          <p>Every great story starts at Phase 1.</p>
+          <a class="btn btn-sand" href="https://wa.me/917984289287" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp (opens in a new tab)" data-whatsapp-link data-testid="footer-whatsapp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+            Chat with us
+          </a>
+        </div>
+        <div>
+          <h2>Address</h2>
+          <address>Phase 1 Cafe, Thaltej - Shilaj Rd, near Nataraj Farm, Shilaj, Ahmedabad, Gujarat 380059</address>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Every day<br>11:00 AM to 1:00 AM</p>
+        </div>
+        <div>
+          <h2>Follow and call</h2>
+          <a href="https://www.instagram.com/phase1cafe/" target="_blank" rel="noopener noreferrer" aria-label="PHASE 1 on Instagram (opens in a new tab)" data-testid="footer-instagram">Instagram @phase1cafe</a><br>
+          <a href="tel:+917984289287" data-phone-link data-testid="footer-call"><span data-phone-text>+91 79842 89287</span></a>
+        </div>
+      </div>
+      <p class="footer-base">© 2026 PHASE 1 Cafe, Ahmedabad</p>
+    </div>
+  </footer>
+</body>
+</html>
