@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gallery | PHASE 1 Cafe, Ahmedabad</title>
-  <meta name="description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the drinks, the food and the moments in between.">
+  <meta name="description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the food, the drinks and the memories.">
   <!-- Site address. If you move to your own domain, replace
        https://phase1-cafe.netlify.app/ in all .html files. -->
   <link rel="canonical" href="https://phase1-cafe.netlify.app/gallery">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="PHASE 1 Cafe">
   <meta property="og:locale" content="en_IN">
   <meta property="og:title" content="Gallery | PHASE 1 Cafe, Ahmedabad">
-  <meta property="og:description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the drinks, the food and the moments in between.">
+  <meta property="og:description" content="A look inside PHASE 1 Cafe in Shilaj, Ahmedabad: the interiors, the food, the drinks and the memories.">
   <meta property="og:url" content="https://phase1-cafe.netlify.app/gallery">
   <meta property="og:image" content="https://phase1-cafe.netlify.app/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -59,7 +59,7 @@
     <section class="page-head on-dark">
       <div class="wrap">
         <h1>Gallery</h1>
-        <p class="lead">The room, the cups, the plates, and what happens around them.</p>
+        <p class="lead">The room, the plates, the cups and the people. Have a look around.</p>
       </div>
       <div class="wave-edge" style="--next: var(--cream)" aria-hidden="true"></div>
     </section>
@@ -69,83 +69,262 @@
         <div class="filters" id="gallery-filters" role="group" aria-label="Filter photos" hidden>
           <button class="filter" type="button" data-filter="all" aria-pressed="true" data-testid="gallery-filter-all">All</button>
           <button class="filter" type="button" data-filter="interiors" aria-pressed="false" data-testid="gallery-filter-interiors">Interiors</button>
-          <button class="filter" type="button" data-filter="drinks" aria-pressed="false" data-testid="gallery-filter-drinks">Drinks</button>
           <button class="filter" type="button" data-filter="food" aria-pressed="false" data-testid="gallery-filter-food">Food</button>
-          <button class="filter" type="button" data-filter="moments" aria-pressed="false" data-testid="gallery-filter-moments">Moments</button>
+          <button class="filter" type="button" data-filter="drinks" aria-pressed="false" data-testid="gallery-filter-drinks">Drinks</button>
+          <button class="filter" type="button" data-filter="memories" aria-pressed="false" data-testid="gallery-filter-memories">Memories</button>
         </div>
         <p class="muted" id="gallery-status" role="status"></p>
       </div>
-      <!-- PLACEHOLDER: 9 illustrations below still stand in for photos. To use a real photo, put it in
-           images/gallery/ and change the src and alt below. The lightbox uses the same image. -->
-      <ul class="gallery" id="gallery" data-filter="all">
-        <!-- Real photo from the cafe's own Google Business listing -->
-        <li class="feature reveal" data-category="interiors">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="The counter at PHASE 1" data-full="images/gallery/interior-counter-1800.jpg" data-testid="gallery-item-01">
-            <span class="frame"><img src="images/gallery/interior-counter-1800.jpg" srcset="images/gallery/interior-counter-900.jpg 900w, images/gallery/interior-counter-1800.jpg 1800w" sizes="(min-width: 1100px) 1240px, 92vw" width="1800" height="1800" loading="lazy" decoding="async" alt="The PHASE 1 counter: a lit PHASE 1 sign above a textured stone bar with an espresso machine, grinder and potted plants"></span>
-            <span class="label">The counter<small>Interiors</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="drinks">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Latte from above (photo placeholder)" data-testid="gallery-item-02">
-            <span class="frame"><img src="images/gallery/04-latte-from-above.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a latte seen from above with leaf art in the foam"></span>
-            <span class="label">Latte from above<small>Drinks, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="food">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Pizza, one slice down (photo placeholder)" data-testid="gallery-item-03">
-            <span class="frame"><img src="images/gallery/07-stone-baked-pizza.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a round pizza with one slice missing"></span>
-            <span class="label">Pizza, one slice down<small>Food, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="moments">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Four cups, one table (photo placeholder)" data-testid="gallery-item-04">
-            <span class="frame"><img src="images/gallery/10-friends-first.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: four coffee cups close together on a table"></span>
-            <span class="label">Four cups, one table<small>Moments, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="drinks">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Iced and tall (photo placeholder)" data-testid="gallery-item-05">
-            <span class="frame"><img src="images/gallery/05-iced-and-tall.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall iced drink with a straw"></span>
-            <span class="label">Iced and tall<small>Drinks, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="food">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Stacked sandwich (photo placeholder)" data-testid="gallery-item-06">
-            <span class="frame"><img src="images/gallery/08-stacked-sandwich.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a tall layered sandwich held with a pick"></span>
-            <span class="label">Stacked sandwich<small>Food, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="moments">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="After midnight (photo placeholder)" data-testid="gallery-item-07">
-            <span class="frame"><img src="images/gallery/11-after-midnight.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a crescent moon over dark blue waves"></span>
-            <span class="label">After midnight<small>Moments, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="drinks">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Slow pour (photo placeholder)" data-testid="gallery-item-08">
-            <span class="frame"><img src="images/gallery/06-slow-pour.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: pour over coffee dripping into a glass flask"></span>
-            <span class="label">Slow pour<small>Drinks, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="food">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="Burnt Basque cheesecake (photo placeholder)" data-testid="gallery-item-09">
-            <span class="frame"><img src="images/gallery/09-basque-cheesecake.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: a slice of cheesecake on a blue plate"></span>
-            <span class="label">Burnt Basque cheesecake<small>Food, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="reveal" data-category="moments">
-          <button class="shot" type="button" aria-haspopup="dialog" data-caption="First chapter (photo placeholder)" data-testid="gallery-item-10">
-            <span class="frame"><img src="images/gallery/12-first-chapter.svg" width="800" height="800" loading="lazy" decoding="async" alt="Placeholder illustration: an open book with waves and a ring on its pages"></span>
-            <span class="label">First chapter<small>Moments, photo placeholder</small></span>
-          </button>
-        </li>
-        <li class="follow-tile">
-          <a href="https://www.instagram.com/phase1cafe/" target="_blank" rel="noopener noreferrer" aria-label="See more on Instagram, @phase1cafe (opens in a new tab)" data-testid="gallery-instagram">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none"/></svg>
-            <span>See more on Instagram</span>
-          </a>
-        </li>
-      </ul>
+      <!-- To add a photo, put it in images/gallery/ and copy an <li> in the section it belongs to.
+           data-category on each section matches a filter button above. -->
+      <div id="gallery">
+        <section class="gallery-section" id="interiors" data-category="interiors" aria-labelledby="interiors-title">
+          <h2 id="interiors-title">Interiors</h2>
+          <ul class="gallery gallery-rooms">
+            <li class="feature reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The counter" data-full="images/gallery/interior-counter-1800.jpg" data-testid="gallery-item-01">
+                <span class="frame"><img src="images/gallery/interior-counter-1800.jpg" srcset="images/gallery/interior-counter-900.jpg 900w, images/gallery/interior-counter-1800.jpg 1800w" sizes="(min-width: 1100px) 620px, 92vw" width="1800" height="1800" loading="lazy" decoding="async" alt="The PHASE 1 counter: a lit PHASE 1 sign above a textured stone bar with an espresso machine, grinder and potted plants"></span>
+                <span class="label">The counter<small>The bar</small></span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Window bench" data-full="images/gallery/interior-window-bench.jpg" data-testid="gallery-item-02">
+                <span class="frame"><img src="images/gallery/interior-window-bench.jpg" width="1080" height="1620" loading="lazy" decoding="async" alt="A cushioned bench and round stone table beside tall windows at night, with the PHASE 1 sign reflected in the glass"></span>
+                <span class="label">Window bench<small>By the window</small></span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The stone wall" data-full="images/gallery/interior-stone-wall.jpg" data-testid="gallery-item-03">
+                <span class="frame"><img src="images/gallery/interior-stone-wall.jpg" width="765" height="1020" loading="lazy" decoding="async" alt="A round table set with food and blue glasses in front of a warmly lit stone wall"></span>
+                <span class="label">The stone wall<small>Stone room</small></span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Facing the bar" data-full="images/gallery/interior-room.jpg" data-testid="gallery-item-04">
+                <span class="frame"><img src="images/gallery/interior-room.jpg" width="1080" height="1620" loading="lazy" decoding="async" alt="Round tables and grey velvet chairs facing the lit bar under an exposed metal ceiling"></span>
+                <span class="label">Facing the bar<small>The bar</small></span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Table by the glass" data-full="images/gallery/interior-window-table.jpg" data-testid="gallery-item-05">
+                <span class="frame"><img src="images/gallery/interior-window-table.jpg" width="665" height="887" loading="lazy" decoding="async" alt="A round stone table with a palm in the centre and grey chairs, next to the windows"></span>
+                <span class="label">Table by the glass<small>By the window</small></span>
+              </button>
+            </li>
+            <li class="wide reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The big table" data-full="images/gallery/interior-oval-table.jpg" data-testid="gallery-item-06">
+                <span class="frame"><img src="images/gallery/interior-oval-table.jpg" width="1280" height="852" loading="lazy" decoding="async" alt="A large oval stone table with red flowers in the middle, in a daylit room with a stone wall and high windows"></span>
+                <span class="label">The big table<small>Stone room</small></span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <section class="gallery-section" id="food" data-category="food" aria-labelledby="food-title">
+          <h2 id="food-title">Food</h2>
+          <ul class="gallery gallery-plates">
+            <li class="lead-shot reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Smoked pepper &amp; corn pizza" data-full="images/gallery/food-smoked-pepper-pizza.jpg" data-testid="gallery-item-07">
+                <span class="frame"><img src="images/gallery/food-smoked-pepper-pizza.jpg" srcset="images/gallery/food-smoked-pepper-pizza-600.jpg 600w, images/gallery/food-smoked-pepper-pizza.jpg 1200w" sizes="(min-width: 1100px) 620px, (min-width: 700px) 46vw, 92vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Smoked pepper and corn pizza with green peppers and a charred crust, on a metal tray"></span>
+                <span class="label">Smoked pepper &amp; corn pizza</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Mexican hot pot" data-full="images/gallery/food-mexican-hot-pot.jpg" data-testid="gallery-item-08">
+                <span class="frame"><img src="images/gallery/food-mexican-hot-pot.jpg" srcset="images/gallery/food-mexican-hot-pot-600.jpg 600w, images/gallery/food-mexican-hot-pot.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Mexican hot pot in a bowl, ringed with tortilla chips and topped with sour cream and a flower"></span>
+                <span class="label">Mexican hot pot</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Truffle mac &amp; cheese croquettes" data-full="images/gallery/food-truffle-mac-croquettes.jpg" data-testid="gallery-item-09">
+                <span class="frame"><img src="images/gallery/food-truffle-mac-croquettes.jpg" srcset="images/gallery/food-truffle-mac-croquettes-600.jpg 600w, images/gallery/food-truffle-mac-croquettes.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Five golden truffle mac and cheese croquettes in a speckled bowl"></span>
+                <span class="label">Truffle mac &amp; cheese croquettes</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Burrata Romesco penne" data-full="images/gallery/food-burrata-romesco-penne.jpg" data-testid="gallery-item-10">
+                <span class="frame"><img src="images/gallery/food-burrata-romesco-penne.jpg" srcset="images/gallery/food-burrata-romesco-penne-600.jpg 600w, images/gallery/food-burrata-romesco-penne.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Penne in Romesco sauce with torn burrata, basil and a slice of toasted bread"></span>
+                <span class="label">Burrata Romesco penne</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Spinach, feta &amp; mozzarella cigars" data-full="images/gallery/food-spinach-feta-cigar.jpg" data-testid="gallery-item-11">
+                <span class="frame"><img src="images/gallery/food-spinach-feta-cigar.jpg" srcset="images/gallery/food-spinach-feta-cigar-600.jpg 600w, images/gallery/food-spinach-feta-cigar.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Crisp spinach, feta and mozzarella rolls stacked on a green sauce"></span>
+                <span class="label">Spinach, feta &amp; mozzarella cigars</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Nachos 2.0" data-full="images/gallery/food-nachos.jpg" data-testid="gallery-item-17">
+                <span class="frame"><img src="images/gallery/food-nachos.jpg" srcset="images/gallery/food-nachos-600.jpg 600w, images/gallery/food-nachos.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Nachos fanned around a speckled plate with crema, herbs and a flower"></span>
+                <span class="label">Nachos 2.0</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Gochujang cauliflower popcorn" data-full="images/gallery/food-gochujang-cauliflower.jpg" data-testid="gallery-item-18">
+                <span class="frame"><img src="images/gallery/food-gochujang-cauliflower.jpg" srcset="images/gallery/food-gochujang-cauliflower-600.jpg 600w, images/gallery/food-gochujang-cauliflower.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Glazed gochujang cauliflower popcorn with sesame and spring onion in a stoneware bowl"></span>
+                <span class="label">Gochujang cauliflower popcorn</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Crispy paneer katsu sando" data-full="images/gallery/food-crispy-paneer-katsu-sando.jpg" data-testid="gallery-item-19">
+                <span class="frame"><img src="images/gallery/food-crispy-paneer-katsu-sando.jpg" srcset="images/gallery/food-crispy-paneer-katsu-sando-600.jpg 600w, images/gallery/food-crispy-paneer-katsu-sando.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Toasted paneer katsu sando with fries and a dipping sauce on a pink plate"></span>
+                <span class="label">Crispy paneer katsu sando</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Avocado crunch toast" data-full="images/gallery/food-avocado-crunch-toast.jpg" data-testid="gallery-item-20">
+                <span class="frame"><img src="images/gallery/food-avocado-crunch-toast.jpg" srcset="images/gallery/food-avocado-crunch-toast-600.jpg 600w, images/gallery/food-avocado-crunch-toast.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Two slices of avocado toast with crumbled cheese, microgreens and a dark drizzle"></span>
+                <span class="label">Avocado crunch toast</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <section class="gallery-section" id="drinks" data-category="drinks" aria-labelledby="drinks-title">
+          <h2 id="drinks-title">Drinks</h2>
+          <ul class="gallery gallery-plates">
+            <li class="lead-shot reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Vanilla rose cold brew" data-full="images/gallery/drink-vanilla-rose-cold-brew.jpg" data-testid="gallery-item-12">
+                <span class="frame"><img src="images/gallery/drink-vanilla-rose-cold-brew.jpg" srcset="images/gallery/drink-vanilla-rose-cold-brew-600.jpg 600w, images/gallery/drink-vanilla-rose-cold-brew.jpg 1200w" sizes="(min-width: 1100px) 620px, (min-width: 700px) 46vw, 92vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Vanilla rose cold brew with a thick cream top and rose petals"></span>
+                <span class="label">Vanilla rose cold brew</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Strawberry matcha latte" data-full="images/gallery/drink-strawberry-matcha-latte.jpg" data-testid="gallery-item-13">
+                <span class="frame"><img src="images/gallery/drink-strawberry-matcha-latte.jpg" srcset="images/gallery/drink-strawberry-matcha-latte-600.jpg 600w, images/gallery/drink-strawberry-matcha-latte.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Strawberry matcha latte layered green, white and red in a round glass"></span>
+                <span class="label">Strawberry matcha latte</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Orange espresso tonic" data-full="images/gallery/drink-orange-espresso-tonic.jpg" data-testid="gallery-item-14">
+                <span class="frame"><img src="images/gallery/drink-orange-espresso-tonic.jpg" srcset="images/gallery/drink-orange-espresso-tonic-600.jpg 600w, images/gallery/drink-orange-espresso-tonic.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Orange espresso tonic over ice with a slice of orange"></span>
+                <span class="label">Orange espresso tonic</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Cappuccino" data-full="images/gallery/drink-cappuccino.jpg" data-testid="gallery-item-15">
+                <span class="frame"><img src="images/gallery/drink-cappuccino.jpg" srcset="images/gallery/drink-cappuccino-600.jpg 600w, images/gallery/drink-cappuccino.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Cappuccino with heart latte art in a stoneware PHASE 1 cup"></span>
+                <span class="label">Cappuccino</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Biscoff shake" data-full="images/gallery/drink-biscoff-shake.jpg" data-testid="gallery-item-16">
+                <span class="frame"><img src="images/gallery/drink-biscoff-shake.jpg" srcset="images/gallery/drink-biscoff-shake-600.jpg 600w, images/gallery/drink-biscoff-shake.jpg 1200w" sizes="(min-width: 1100px) 300px, (min-width: 700px) 33vw, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Biscoff shake in a tall glass with whipped cream and a biscuit"></span>
+                <span class="label">Biscoff shake</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Mocha cold foam cold brew" data-full="images/gallery/drink-mocha-cold-foam-cold-brew.jpg" data-testid="gallery-item-21">
+                <span class="frame"><img src="images/gallery/drink-mocha-cold-foam-cold-brew.jpg" srcset="images/gallery/drink-mocha-cold-foam-cold-brew-600.jpg 600w, images/gallery/drink-mocha-cold-foam-cold-brew.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Cold brew with mocha foam running down the inside of a short glass"></span>
+                <span class="label">Mocha cold foam cold brew</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Strawberry cold foam latte" data-full="images/gallery/drink-strawberry-cold-foam-latte.jpg" data-testid="gallery-item-22">
+                <span class="frame"><img src="images/gallery/drink-strawberry-cold-foam-latte.jpg" srcset="images/gallery/drink-strawberry-cold-foam-latte-600.jpg 600w, images/gallery/drink-strawberry-cold-foam-latte.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Layered iced latte with strawberry at the base and pale foam on top"></span>
+                <span class="label">Strawberry cold foam latte</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="V60 pour over" data-full="images/gallery/drink-v60-pour-over.jpg" data-testid="gallery-item-23">
+                <span class="frame"><img src="images/gallery/drink-v60-pour-over.jpg" srcset="images/gallery/drink-v60-pour-over-600.jpg 600w, images/gallery/drink-v60-pour-over.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Black pour over coffee in a terracotta PHASE 1 cup"></span>
+                <span class="label">V60 pour over</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Iced pistachio latte" data-full="images/gallery/drink-iced-pistachio-latte.jpg" data-testid="gallery-item-24">
+                <span class="frame"><img src="images/gallery/drink-iced-pistachio-latte.jpg" srcset="images/gallery/drink-iced-pistachio-latte-600.jpg 600w, images/gallery/drink-iced-pistachio-latte.jpg 1200w" sizes="(min-width: 1100px) 300px, 46vw" width="1200" height="1200" loading="lazy" decoding="async" alt="Iced pistachio latte in a glass shaped like a milk carton"></span>
+                <span class="label">Iced pistachio latte</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- First photo from the cafe; the rest are photos and video stills from its own Instagram, @phase1cafe -->
+        <section class="gallery-section" id="memories" data-category="memories" aria-labelledby="memories-title">
+          <h2 id="memories-title">Memories</h2>
+          <ul class="gallery gallery-plates">
+            <li class="lead-shot reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="An evening with friends" data-testid="gallery-item-37">
+                <span class="frame"><img src="images/gallery/memory-evening-with-friends.jpg" width="1350" height="1800" style="object-position: 50% 66%" loading="lazy" decoding="async" alt="Six friends smiling with a bouquet of flowers in front of the lit waterfall wall at night"></span>
+                <span class="label">An evening with friends</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="A table by the bar" data-testid="gallery-item-25">
+                <span class="frame"><img src="images/gallery/memory-table-by-the-bar.jpg" width="1276" height="718" style="object-position: 78% 50%" loading="lazy" decoding="async" alt="Two bowls of food being served to a guest at a stone table, the PHASE 1 sign lit above the bar behind"></span>
+                <span class="label">A table by the bar</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="A table full of friends" data-testid="gallery-item-26">
+                <span class="frame"><img src="images/gallery/memory-table-of-friends.jpg" width="720" height="396" loading="lazy" decoding="async" alt="Three friends laughing over coffee at a round table in the garden"></span>
+                <span class="label">A table full of friends</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Coffee with a smile" data-testid="gallery-item-27">
+                <span class="frame"><img src="images/gallery/memory-coffee-with-a-smile.jpg" width="720" height="960" style="object-position: 50% 40%" loading="lazy" decoding="async" alt="A smiling team member behind the counter holding a blue PHASE 1 cup"></span>
+                <span class="label">Coffee with a smile</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Dinner for two" data-testid="gallery-item-28">
+                <span class="frame"><img src="images/gallery/memory-dinner-for-two.jpg" width="720" height="950" loading="lazy" decoding="async" alt="Two guests sharing dinner outside at night, with the PHASE 1 sign glowing through the window"></span>
+                <span class="label">Dinner for two</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="At the machine" data-testid="gallery-item-29">
+                <span class="frame"><img src="images/gallery/memory-at-the-machine.jpg" width="720" height="750" loading="lazy" decoding="async" alt="A barista in a cap working the espresso machine"></span>
+                <span class="label">At the machine</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The waterfall" data-testid="gallery-item-30">
+                <span class="frame"><img src="images/gallery/memory-the-waterfall.jpg" width="720" height="960" loading="lazy" decoding="async" alt="Water running down a lit stone wall with hanging plants"></span>
+                <span class="label">The waterfall</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Under the sign" data-testid="gallery-item-31">
+                <span class="frame"><img src="images/gallery/memory-under-the-sign.jpg" width="1440" height="1920" style="object-position: 50% 60%" loading="lazy" decoding="async" alt="Two people standing together in front of the PHASE 1 counter and sign"></span>
+                <span class="label">Under the sign</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Toast to start" data-testid="gallery-item-32">
+                <span class="frame"><img src="images/gallery/memory-toast-to-start.jpg" width="720" height="960" style="object-position: 50% 60%" loading="lazy" decoding="async" alt="A guest about to eat a loaded toast at a table by the window"></span>
+                <span class="label">Toast to start</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The first pour" data-testid="gallery-item-33">
+                <span class="frame"><img src="images/gallery/memory-the-first-pour.jpg" width="720" height="860" loading="lazy" decoding="async" alt="Espresso pouring from the machine into a small glass jug"></span>
+                <span class="label">The first pour</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Talking till late" data-testid="gallery-item-34">
+                <span class="frame"><img src="images/gallery/memory-talking-till-late.jpg" width="720" height="396" loading="lazy" decoding="async" alt="Two people talking at a table among plants at night"></span>
+                <span class="label">Talking till late</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="The garden path" data-testid="gallery-item-35">
+                <span class="frame"><img src="images/gallery/memory-garden-path.jpg" width="1276" height="718" loading="lazy" decoding="async" alt="A stone and gravel path between the cafe windows and a row of tables under trees"></span>
+                <span class="label">The garden path</span>
+              </button>
+            </li>
+            <li class="reveal">
+              <button class="shot" type="button" aria-haspopup="dialog" data-caption="Lights on" data-testid="gallery-item-36">
+                <span class="frame"><img src="images/gallery/memory-lights-on.jpg" width="1200" height="990" loading="lazy" decoding="async" alt="The glass front of PHASE 1 lit up at night under the trees"></span>
+                <span class="label">Lights on</span>
+              </button>
+            </li>
+          </ul>
+        </section>
+      </div>
     </section>
 
     <dialog class="lightbox on-dark" id="lightbox" aria-label="Photo viewer" data-testid="lightbox">

@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Menu: Coffee, Cold, Food and Desserts | PHASE 1 Cafe</title>
-  <meta name="description" content="See the PHASE 1 Cafe menu: coffee, cold drinks, pizza, toasties, pasta and desserts, served daily from 11 AM to 1 AM in Shilaj, Ahmedabad.">
+  <title>Menu: Coffee, Small Plates, Pasta and Pizza | PHASE 1 Cafe</title>
+  <meta name="description" content="See the PHASE 1 Cafe menu: coffee, cold brew, matcha, shakes, small plates, pasta and stone-baked pizza, all vegetarian, served daily from 11 AM to 1 AM in Shilaj, Ahmedabad.">
   <!-- Site address. If you move to your own domain, replace
        https://phase1-cafe.netlify.app/ in all .html files. -->
   <link rel="canonical" href="https://phase1-cafe.netlify.app/menu">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="PHASE 1 Cafe">
   <meta property="og:locale" content="en_IN">
-  <meta property="og:title" content="Menu: Coffee, Cold, Food and Desserts | PHASE 1 Cafe">
-  <meta property="og:description" content="See the PHASE 1 Cafe menu: coffee, cold drinks, pizza, toasties, pasta and desserts, served daily from 11 AM to 1 AM in Shilaj, Ahmedabad.">
+  <meta property="og:title" content="Menu: Coffee, Small Plates, Pasta and Pizza | PHASE 1 Cafe">
+  <meta property="og:description" content="See the PHASE 1 Cafe menu: coffee, cold brew, matcha, shakes, small plates, pasta and stone-baked pizza, all vegetarian, served daily from 11 AM to 1 AM in Shilaj, Ahmedabad.">
   <meta property="og:url" content="https://phase1-cafe.netlify.app/menu">
   <meta property="og:image" content="https://phase1-cafe.netlify.app/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -69,17 +69,18 @@
         <div class="filters" id="menu-filters" role="group" aria-label="Filter the menu by category" hidden>
           <button class="filter" type="button" data-filter="all" aria-pressed="true" data-testid="menu-filter-all">All</button>
           <button class="filter" type="button" data-filter="coffee" aria-pressed="false" data-testid="menu-filter-coffee">Coffee</button>
-          <button class="filter" type="button" data-filter="cold" aria-pressed="false" data-testid="menu-filter-cold">Cold</button>
-          <button class="filter" type="button" data-filter="food" aria-pressed="false" data-testid="menu-filter-food">Food</button>
-          <button class="filter" type="button" data-filter="desserts" aria-pressed="false" data-testid="menu-filter-desserts">Desserts</button>
+          <button class="filter" type="button" data-filter="cold" aria-pressed="false" data-testid="menu-filter-cold">Cold coffee</button>
+          <button class="filter" type="button" data-filter="shakes" aria-pressed="false" data-testid="menu-filter-shakes">Shakes and coolers</button>
+          <button class="filter" type="button" data-filter="plates" aria-pressed="false" data-testid="menu-filter-plates">Small plates</button>
+          <button class="filter" type="button" data-filter="mains" aria-pressed="false" data-testid="menu-filter-mains">Pasta and pizza</button>
         </div>
       </div>
     </div>
 
     <div class="wrap" style="padding-bottom: var(--section)">
-      <!-- PLACEHOLDER: all items and prices below are samples, replace before launch -->
+      <!-- Items and prices from the cafe's printed menu on its District listing. -->
       <div class="menu-note">
-        <span class="tag">Sample items and prices</span>
+        <span class="tag">All vegetarian</span>
         <p class="muted" id="menu-status" role="status"></p>
       </div>
       <div class="menu-groups" id="menu-groups" style="scroll-margin-top: 90px">
@@ -88,123 +89,376 @@
             <svg viewBox="0 0 176 176" aria-hidden="true" focusable="false"><circle cx="88" cy="88" r="73.5" fill="none" stroke="currentColor" stroke-width="24"/></svg>
             <h2 id="coffee-title">Coffee</h2>
           </div>
-          <ul class="menu-list">
-            <li class="menu-item">
-              <div class="title-row"><h3>Espresso</h3><span class="price">₹120</span></div>
-              <p>A short double, dark and syrupy.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Cappuccino</h3><span class="price">₹180</span></div>
-              <p>Equal parts espresso, milk and foam.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Phase 1 Latte</h3><span class="price">₹220</span></div>
-              <p>Our house latte with jaggery caramel.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Flat White</h3><span class="price">₹200</span></div>
-              <p>Less foam, more coffee.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Mocha</h3><span class="price">₹230</span></div>
-              <p>Espresso, dark chocolate, steamed milk.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Pour Over</h3><span class="price">₹250</span></div>
-              <p>One cup, brewed by hand. Ask what's in the grinder.</p>
-            </li>
-          </ul>
+          <div class="menu-group-body">
+            <h3>Coffee bar</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Espresso</h4><span class="price">₹150</span></div>
+                <p>Hot or iced.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Double Espresso</h4><span class="price">₹190</span></div>
+                <p>A fuller double shot.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Americano</h4><span class="price">₹190</span></div>
+                <p>Espresso with hot water.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Cortado</h4><span class="price">₹210</span></div>
+                <p>Espresso balanced with steamed milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Cappuccino</h4><span class="price">₹220</span></div>
+                <p>Espresso, steamed milk and dense foam.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Flat White</h4><span class="price">₹230</span></div>
+                <p>Double espresso with glossy microfoam.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>V60 Pour Over</h4><span class="price">₹290</span></div>
+                <p>A clean single-origin hand brew.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>French Press</h4><span class="price">₹270</span></div>
+                <p>Full-bodied immersion-brewed coffee.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Pistachio Affogato</h4><span class="price">₹390</span></div>
+                <p>Vanilla ice cream, espresso and pistachio crumble.</p>
+              </li>
+            </ul>
+            <h3>Coffee lattes</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Cafe Latte</h4><span class="price"><small>Hot</small> ₹230 <small>Cold</small> ₹290</span></div>
+                <p>Espresso with silky milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Mocha Latte</h4><span class="price"><small>Hot</small> ₹260 <small>Cold</small> ₹320</span></div>
+                <p>Espresso, dark chocolate and milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Pistachio Latte</h4><span class="price"><small>Hot</small> ₹340 <small>Cold</small> ₹360</span></div>
+                <p>Espresso, pistachio and milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Coconut Vanilla Latte</h4><span class="price"><small>Cold</small> ₹360</span></div>
+                <p>Espresso, coconut milk, vanilla and cold foam.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Date Cinnamon Latte</h4><span class="price"><small>Cold</small> ₹360</span></div>
+                <p>Espresso, date, cinnamon and chilled milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Strawberry Cold Foam Latte</h4><span class="price"><small>Cold</small> ₹370</span></div>
+                <p>Iced latte, strawberry cold foam and berry dust.</p>
+              </li>
+            </ul>
+            <h3>Matcha</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Matcha Latte</h4><span class="price"><small>Hot</small> ₹320 <small>Cold</small> ₹320</span></div>
+                <p>Whisked matcha and milk.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Strawberry Matcha Latte</h4><span class="price"><small>Cold</small> ₹350</span></div>
+                <p>Matcha, strawberry and chilled milk.</p>
+              </li>
+            </ul>
+          </div>
         </section>
         <section class="card menu-group" id="cold" data-category="cold" aria-labelledby="cold-title">
           <div class="menu-group-head">
             <svg viewBox="0 0 176 176" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="22" d="M0 26c22 0 24-13 44-13s24 13 44 13 24-13 44-13 22 13 44 13M0 67c22 0 24-13 44-13s24 13 44 13 24-13 44-13 22 13 44 13M0 108c22 0 24-13 44-13s24 13 44 13 24-13 44-13 22 13 44 13M0 149c22 0 24-13 44-13s24 13 44 13 24-13 44-13 22 13 44 13"/></svg>
-            <h2 id="cold-title">Cold</h2>
+            <h2 id="cold-title">Cold coffee</h2>
           </div>
-          <ul class="menu-list">
-            <li class="menu-item">
-              <div class="title-row"><h3>Cold Brew</h3><span class="price">₹210</span></div>
-              <p>Steeped overnight, served black over ice.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Iced Latte</h3><span class="price">₹220</span></div>
-              <p>Double shot over cold milk.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Blue Wave Cooler</h3><span class="price">₹240</span></div>
-              <p>Butterfly pea flower, lime and soda.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Peach Iced Tea</h3><span class="price">₹190</span></div>
-              <p>Black tea, peach, a little mint.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Hazelnut Frappe</h3><span class="price">₹260</span></div>
-              <p>Blended with coffee, cream and hazelnut.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Mango Smoothie</h3><span class="price">₹250</span></div>
-              <p>Mango, yoghurt and cardamom.</p>
-            </li>
-          </ul>
+          <div class="menu-group-body">
+            <h3>Cold coffee and cold brew</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Cold Coffee</h4><span class="price">₹320</span></div>
+                <p>Coffee, milk, Monin frappe powder and ice.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Vietnamese Cold Coffee</h4><span class="price">₹330</span></div>
+                <p>Strong coffee, condensed milk and ice.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Tiramisu Cold Coffee</h4><span class="price">₹360</span></div>
+                <p>Coffee, mascarpone-style cream, cocoa and biscuit dust.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Pistachio Cold Coffee</h4><span class="price">₹390</span></div>
+                <p>Blended coffee, pistachio, milk and Monin frappe powder.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Cold Brew</h4><span class="price">₹290</span></div>
+                <p>Slow-steeped, smooth and naturally chocolatey.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Nitro Cold Brew</h4><span class="price">₹330</span></div>
+                <p>Velvety cold brew on nitro.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Mocha Cold Foam Cold Brew</h4><span class="price">₹360</span></div>
+                <p>Cold brew, dark mocha foam and cocoa dust.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Vanilla Rose Cold Brew</h4><span class="price">₹390</span></div>
+                <p>Cold brew, vanilla cold foam and rose petal finish.</p>
+              </li>
+            </ul>
+            <h3>Coffee coolers</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Espresso Tonic</h4><span class="price">₹320</span></div>
+                <p>Espresso, tonic and citrus peel.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Orange Espresso Tonic</h4><span class="price">₹330</span></div>
+                <p>Espresso, orange, tonic and a pinch of salt.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Mazagran</h4><span class="price">₹330</span></div>
+                <p>Portuguese coffee lemonade, cold and sparkling.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Passionfruit Mazagran</h4><span class="price">₹350</span></div>
+                <p>Coffee, passionfruit, lemon and soda.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Ginger Lime Espresso Fizz</h4><span class="price">₹340</span></div>
+                <p>Espresso, ginger, lime and sparkling water.</p>
+              </li>
+            </ul>
+            <h3>Frappes</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Dark Mocha Frappe</h4><span class="price">₹340</span></div>
+                <p>Coffee, chocolate frappe powder and milk, blended thick.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Salted Caramel Frappe</h4><span class="price">₹350</span></div>
+                <p>Coffee, caramel, sea salt and vanilla frappe base.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Biscoff Frappe</h4><span class="price">₹380</span></div>
+                <p>Coffee, caramelised biscuit butter and vanilla frappe base.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Malted Hazelnut Frappe</h4><span class="price">₹380</span></div>
+                <p>Coffee, hazelnut, malt and vanilla frappe base.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Coconut Creme Brulee Frappe</h4><span class="price">₹380</span></div>
+                <p>Coffee, coconut, caramel and vanilla frappe base.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Banoffee Espresso Frappe</h4><span class="price">₹390</span></div>
+                <p>Coffee, banana, caramel and vanilla frappe base.</p>
+              </li>
+            </ul>
+          </div>
         </section>
-        <section class="card menu-group" id="food" data-category="food" aria-labelledby="food-title">
+        <section class="card menu-group" id="shakes" data-category="shakes" aria-labelledby="shakes-title">
           <div class="menu-group-head">
             <svg viewBox="0 0 180 176" aria-hidden="true" focusable="false"><path fill="currentColor" d="M44 0c36 36 36 84 13 122 43-24 88-18 123 14-30 31-73 37-110 21l-23-16-1 34C20 175 0 155 0 130l35-1C20 108 14 92 14 68 14 42 25 18 44 0zM105 26h47v46l-36-1c-7 0-11-5-11-12z"/></svg>
-            <h2 id="food-title">Food</h2>
+            <h2 id="shakes-title">Shakes and coolers</h2>
           </div>
-          <ul class="menu-list">
-            <li class="menu-item">
-              <div class="title-row"><h3>Margherita Pizza</h3><span class="price">₹380</span></div>
-              <p>Tomato, mozzarella and basil on a thin base.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Farmhouse Pizza</h3><span class="price">₹440</span></div>
-              <p>Peppers, corn, olives, onion and mushroom.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Paneer Tikka Toastie</h3><span class="price">₹290</span></div>
-              <p>Charred paneer, mint chutney, melted cheese.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Pesto Penne</h3><span class="price">₹360</span></div>
-              <p>Basil pesto, cherry tomato, parmesan-style cheese.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Peri Peri Fries</h3><span class="price">₹190</span></div>
-              <p>Crisp, spicy, with garlic mayo.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Avocado Sourdough</h3><span class="price">₹340</span></div>
-              <p>Lime, chilli flakes and toasted seeds.</p>
-            </li>
-          </ul>
+          <div class="menu-group-body">
+            <h3>Shakes</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Vanilla Bean Shake</h4><span class="price">₹320</span></div>
+                <p>Vanilla ice cream, milk and real vanilla.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Belgian Chocolate Shake</h4><span class="price">₹350</span></div>
+                <p>Thick dark-chocolate shake.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Strawberry Cheesecake Shake</h4><span class="price">₹360</span></div>
+                <p>Strawberry, cream-cheese notes and biscuit crumble.</p>
+              </li>
+            </ul>
+            <h3>Hot chocolate</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Hot Chocolate</h4><span class="price">₹320</span></div>
+                <p>Smooth chocolate frappe powder, rich but balanced.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Dark Hot Chocolate</h4><span class="price">₹350</span></div>
+                <p>Extra chocolate frappe powder with dark cocoa.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Pistachio Hot Chocolate</h4><span class="price">₹380</span></div>
+                <p>White chocolate, pistachio and sea salt.</p>
+              </li>
+            </ul>
+            <h3>Iced tea and coolers</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Lemon Iced Tea</h4><span class="price">₹250</span></div>
+                <p>Black tea, lemon and a clean citrus finish.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Peach Iced Tea</h4><span class="price">₹260</span></div>
+                <p>Black tea, peach and lemon.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Berry Hibiscus Cooler</h4><span class="price">₹280</span></div>
+                <p>Hibiscus tea, berries, lemon and soda.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Lychee Lemonade</h4><span class="price">₹270</span></div>
+                <p>Lychee, lemon and sparkling water.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Cucumber Mint Cooler</h4><span class="price">₹270</span></div>
+                <p>Cucumber, mint, lime and sparkling water.</p>
+              </li>
+            </ul>
+            <h3>Mojitos <small>All alcohol-free</small></h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Lime Mint Mojito</h4><span class="price">₹280</span></div>
+                <p>Lime, mint and sparkling water.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Mango Chilli Mint Mojito</h4><span class="price">₹300</span></div>
+                <p>Mango, mint, lime and a mild chilli lift.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Blueberry Basil Mojito</h4><span class="price">₹310</span></div>
+                <p>Blueberry, basil, lemon and soda.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Watermelon Rose Mojito</h4><span class="price">₹300</span></div>
+                <p>Fresh watermelon, lime and a delicate rose note.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Lychee Mint Mojito</h4><span class="price">₹300</span></div>
+                <p>Lychee, mint, lime and sparkling water.</p>
+              </li>
+            </ul>
+          </div>
         </section>
-        <section class="card menu-group" id="desserts" data-category="desserts" aria-labelledby="desserts-title">
+        <section class="card menu-group" id="plates" data-category="plates" aria-labelledby="plates-title">
           <div class="menu-group-head">
             <svg viewBox="0 0 151 151" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0 0c40 2 64 22 75 60C84 24 110 2 151 0c-1 46-31 76-76 76C32 76 0 44 0 0zm0 75c40 2 64 22 75 60 9-36 35-58 76-60-1 46-31 76-76 76-43 0-75-32-75-76z"/></svg>
-            <h2 id="desserts-title">Desserts</h2>
+            <h2 id="plates-title">Small plates</h2>
           </div>
-          <ul class="menu-list">
-            <li class="menu-item">
-              <div class="title-row"><h3>Burnt Basque Cheesecake</h3><span class="price">₹290</span></div>
-              <p>Dark on top, barely set in the middle.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Tiramisu</h3><span class="price">₹310</span></div>
-              <p>Coffee-soaked sponge, mascarpone, cocoa.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Dark Chocolate Brownie</h3><span class="price">₹220</span></div>
-              <p>Warm, with vanilla ice cream.</p>
-            </li>
-            <li class="menu-item">
-              <div class="title-row"><h3>Biscoff Waffle</h3><span class="price">₹280</span></div>
-              <p>Caramel biscuit spread and crumble.</p>
-            </li>
-          </ul>
+          <div class="menu-group-body">
+            <h3>The Fry Station</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Salted Fries</h4><span class="price">₹275</span></div>
+                <p>Golden fries, sea salt and tomato ketchup.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Peri-Peri Fries</h4><span class="price">₹295</span></div>
+                <p>Crisp fries, peri-peri seasoning and garlic mayo.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Loaded Cheese Fries</h4><span class="price">₹345</span></div>
+                <p>Fries, warm cheddar sauce, jalapeño and spring onion.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Truffle Parmesan Fries</h4><span class="price">₹395</span></div>
+                <p>Crisp fries, truffle oil, vegetarian parmesan and parsley.</p>
+              </li>
+            </ul>
+            <h3>Basic Starters</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Mozzarella Sticks</h4><span class="price">₹395</span></div>
+                <p>Golden crumb-coated mozzarella, served with tomato marinara.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Classic Garlic Bread</h4><span class="price">₹295</span></div>
+                <p>Toasted bread, roasted garlic butter and parsley.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Three Cheese Garlic Bread</h4><span class="price">₹375</span></div>
+                <p>Garlic bread, mozzarella, cheddar, vegetarian parmesan and herbs.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Crispy Onion Rings</h4><span class="price">₹325</span></div>
+                <p>Golden onion rings, smoked paprika and chipotle mayo.</p>
+              </li>
+            </ul>
+            <h3>The Cantina</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Nachos 2.0</h4><span class="price">₹475</span></div>
+                <p>Tortilla chips, Mexican beans, roasted corn, pico, jalapeño, guacamole, queso and chilli crema.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Mexican Hot Pot</h4><span class="price">₹525</span></div>
+                <p>Bubbling cast iron with smoky tomato-chipotle sauce, beans, roasted vegetables, corn, queso and tortilla shards.</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="card menu-group" id="mains" data-category="mains" aria-labelledby="mains-title">
+          <div class="menu-group-head">
+            <svg viewBox="0 0 176 176" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="26" d="M10 158c44 0 62-24 74-70s30-70 82-70"/></svg>
+            <h2 id="mains-title">Pasta and pizza</h2>
+          </div>
+          <div class="menu-group-body">
+            <h3>Pasta Works <small>All eggless</small></h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Roasted Tomato Pomodoro Spaghetti</h4><span class="price">₹450</span></div>
+                <p>Slow-roasted tomato sauce, garlic, basil, vegetarian parmesan and chilli oil.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Truffle Forest Fettuccine</h4><span class="price">₹575</span></div>
+                <p>Wild mushrooms, truffle cream, vegetarian parmesan, herb butter and chives.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Miso Corn &amp; Chilli Fettuccine</h4><span class="price">₹525</span></div>
+                <p>Creamed corn, miso butter, vegetarian parmesan, chilli crunch and spring onion.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Baked Spinach Ricotta Penne</h4><span class="price">₹545</span></div>
+                <p>Creamed spinach, ricotta, tomato cream, mozzarella and herb crumb.</p>
+              </li>
+            </ul>
+            <h3>The Deck <small>11-inch stone-baked pizzas</small></h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="title-row"><h4>Margherita</h4><span class="price">₹700</span></div>
+                <p>San Marzano-style tomato, fior di latte, fresh basil and vegetarian parmesan.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Bianca Florentine</h4><span class="price">₹825</span></div>
+                <p>Garlic cream, spinach, roasted mushrooms, ricotta, mozzarella and vegetarian parmesan.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Burnt Corn &amp; Jalapeño</h4><span class="price">₹775</span></div>
+                <p>Chipotle cream, roasted corn, fresh jalapeño, mozzarella and chilli butter.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Burrata Pomodoro</h4><span class="price">₹995</span></div>
+                <p>Tomato base, mozzarella, roasted cherry tomato, burrata, basil pesto and balsamic.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Four Cheese, Hot Honey</h4><span class="price">₹925</span></div>
+                <p>Mozzarella, cheddar, ricotta, vegetarian parmesan, chilli honey and cracked pepper.</p>
+              </li>
+              <li class="menu-item">
+                <div class="title-row"><h4>Korean Mushroom Pizza</h4><span class="price">₹875</span></div>
+                <p>Gochujang cream, roasted mushrooms, mozzarella, sesame, scallion and chilli oil.</p>
+              </li>
+            </ul>
+          </div>
         </section>
       </div>
-      <p class="muted" style="margin-top: 32px">Allergies or a special diet? Tell us before you order and we'll talk you through it.</p>
+      <p class="muted" style="margin-top: 32px">Prices are in rupees, taxes extra. Allergies or a special diet? Tell us before you order and we'll talk you through it.</p>
     </div>
   </main>
 

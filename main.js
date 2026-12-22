@@ -188,13 +188,13 @@
   const gallery = $("#gallery");
   const lightbox = $("#lightbox");
   if (gallery && lightbox) {
-    const items = $$("li[data-category]", gallery);
+    const sections = $$("[data-category]", gallery);
+    const visibleShots = () => sections.filter((s) => !s.hidden).flatMap((s) => $$(".shot", s));
     const status = $("#gallery-status");
-    const applyGallery = setupFilters($("#gallery-filters"), items, (value) => {
-      gallery.dataset.filter = value; // the layout in styles.css adapts to the filter
-      const n = items.filter((i) => !i.hidden).length;
+    const applyGallery = setupFilters($("#gallery-filters"), sections, () => {
+      const n = visibleShots().length;
       status.textContent = n + (n === 1 ? " photo" : " photos");
-      items.forEach((i) => i.classList.add("is-in"));
+      $$(".reveal", gallery).forEach((i) => i.classList.add("is-in"));
     });
     applyGallery("all");
 
@@ -215,7 +215,7 @@
     };
     const open = (button) => {
       opener = button;
-      set = items.filter((i) => !i.hidden).map((i) => $(".shot", i));
+      set = visibleShots();
       show(set.indexOf(button));
       // Keep the page from shifting when its scrollbar disappears
       const bar = window.innerWidth - document.documentElement.clientWidth;
